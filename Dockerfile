@@ -50,7 +50,7 @@ RUN \
   chown -R runner:users /asdf
 
 # ---- Runner configuration ----
-ARG GH_RUNNER_VERSION="2.338.2"
+ARG GH_RUNNER_VERSION="2.339.0"
 
 # Set to linux/arm64 to build for arm
 ARG TARGETPLATFORM
